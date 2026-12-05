@@ -3,6 +3,7 @@
   "node": true,
   "undef": true,
   "unused": false,
+  "sub": true,
   "asi": true,
   "globals": {
     "require": false,
