@@ -1,0 +1,14 @@
+{
+  "esversion": 11,
+  "node": true,
+  "undef": true,
+  "unused": false,
+  "asi": true,
+  "globals": {
+    "require": false,
+    "module": false,
+    "process": false,
+    "console": false,
+    "__dirname": false
+  }
+}
